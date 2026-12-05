@@ -7,3 +7,4 @@ htmlcov/
 .ruff_cache/
 .env
 
+coverage.xml
